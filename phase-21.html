@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 21: Outlaw gangs</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">All phases</a><a href="milestone-g.html">Milestone G</a><a href="phase-20.html">Previous</a><a href="phase-22.html">Next</a></nav><h1>Phase 21: Outlaw gangs</h1><p><b>Goal:</b> Crime that organizes itself.</p><p><b>You will see:</b> A gang robbing a train and a posse hunting it.</p><p><b>Done when:</b> Gangs rise and fall over years without script.</p><section class="card"><h2>Turn 1: Design</h2><button data-copy>Copy prompt</button><pre>We are starting Phase 21: Outlaw gangs of Frontier World.
+Goal: Crime that organizes itself.
+
+Read docs/ROADMAP.md and the current code. Then write docs/design/phase-21.md covering data model, systems, protocol changes, database changes, UI, tests and risks for these tasks:
+1. Add gangs with leaders.
+2. Add recruitment of the desperate.
+3. Add hideouts.
+4. Add robberies of banks, trains and stages.
+5. Add loot sharing and loyalty.
+6. Add informers and betrayal.
+7. Add posses and bounties.
+8. Add gang growth and collapse.
+9. Build a gang overview screen.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Do not write feature code yet. List any decision you need from me, then wait. If dependencies are not installed, run pnpm install. The database needs a .env file copied from .env.example.</pre></section><section class="card"><h2>Turn 2: Task 21.1 Add gangs with leaders.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 21: Outlaw gangs.
+Task 21.1: Add gangs with leaders.
+
+Specifics: Gang members, leader and rules for who follows.
+
+Read docs/design/phase-21.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 3: Task 21.2 Add recruitment of the desperate.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 21: Outlaw gangs.
+Task 21.2: Add recruitment of the desperate.
+
+Specifics: Desperate and ambitious citizens join.
+
+Read docs/design/phase-21.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 4: Task 21.3 Add hideouts.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 21: Outlaw gangs.
+Task 21.3: Add hideouts.
+
+Specifics: Locations chosen from terrain and secrecy.
+
+Read docs/design/phase-21.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 5: Task 21.4 Add robberies of banks, trains and stages.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 21: Outlaw gangs.
+Task 21.4: Add robberies of banks, trains and stages.
+
+Specifics: Targets chosen by reward and risk.
+
+Read docs/design/phase-21.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 6: Task 21.5 Add loot sharing and loyalty.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 21: Outlaw gangs.
+Task 21.5: Add loot sharing and loyalty.
+
+Specifics: Shares by rank; unfair shares reduce loyalty.
+
+Read docs/design/phase-21.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 7: Task 21.6 Add informers and betrayal.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 21: Outlaw gangs.
+Task 21.6: Add informers and betrayal.
+
+Specifics: Members may sell information to the law.
+
+Read docs/design/phase-21.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 8: Task 21.7 Add posses and bounties.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 21: Outlaw gangs.
+Task 21.7: Add posses and bounties.
+
+Specifics: Citizens form posses; bounties paid on proof.
+
+Read docs/design/phase-21.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 9: Task 21.8 Add gang growth and collapse.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 21: Outlaw gangs.
+Task 21.8: Add gang growth and collapse.
+
+Specifics: Growth by success; collapse by arrest, betrayal or poverty.
+
+Read docs/design/phase-21.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 10: Task 21.9 Build a gang overview screen.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 21: Outlaw gangs.
+Task 21.9: Build a gang overview screen.
+
+Specifics: Members, loot, loyalty and heat.
+
+Read docs/design/phase-21.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 11: Verify phase</h2><button data-copy>Copy prompt</button><pre>Verify Phase 21: Outlaw gangs of Frontier World. Do not add features.
+
+Expected visible result: A gang robbing a train and a posse hunting it.
+Done when: Gangs rise and fall over years without script.
+
+Check every task in the phase against the design. Write or run a test for the done-when condition, run typecheck, lint, tests, replay check and the tick-time benchmark if they exist. Report each item as pass or fail with evidence. Fix failures one at a time after telling me the cause.</pre></section><nav><a href="index.html">All phases</a><a href="milestone-g.html">Milestone G</a><a href="phase-20.html">Previous</a><a href="phase-22.html">Next</a></nav>
+</main>
+<script src="copy.js"></script>
+</body>
+</html>

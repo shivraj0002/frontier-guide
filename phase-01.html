@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 1: Simulation core</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">All phases</a><a href="milestone-a.html">Milestone A</a><a href="phase-02.html">Next</a></nav><h1>Phase 1: Simulation core</h1><p><b>Goal:</b> Build the base every system depends on.</p><p><b>You will see:</b> The ground with a running calendar.</p><p><b>Done when:</b> Two runs with the same seed and inputs give the same hash.</p><section class="card"><h2>Turn 1: Design</h2><button data-copy>Copy prompt</button><pre>We are starting Phase 1: Simulation core of Frontier World.
+Goal: Build the base every system depends on.
+
+Read docs/ROADMAP.md and the current code. Then write docs/design/phase-01.md covering data model, systems, protocol changes, database changes, UI, tests and risks for these tasks:
+1. Define units and the tick rate.
+2. Define game time (one game day equals 24 real minutes).
+3. Build the calendar with day, month, season and year.
+4. Extend the seeded random generator with separate streams per system.
+5. Introduce the entity registry.
+6. Define the fixed order in which systems run.
+7. Define the world state shape and its hash.
+8. Send the clock from the server to the browser.
+9. Show date, tick and seed on screen.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Do not write feature code yet. List any decision you need from me, then wait. If dependencies are not installed, run pnpm install. The database needs a .env file copied from .env.example.</pre></section><section class="card"><h2>Turn 2: Task 1.1 Define units and the tick rate.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 1: Simulation core.
+Task 1.1: Define units and the tick rate.
+
+Specifics: Integer units for positions and money; export tick rate and tile size from one module; keep the existing random generator tests passing.
+
+Read docs/design/phase-01.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 3: Task 1.2 Define game time (one game day equals 24 real minutes).</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 1: Simulation core.
+Task 1.2: Define game time (one game day equals 24 real minutes).
+
+Specifics: One game day is 24 real minutes at 10 ticks per second; add tick to game time conversion functions with tests.
+
+Read docs/design/phase-01.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 4: Task 1.3 Build the calendar with day, month, season and year.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 1: Simulation core.
+Task 1.3: Build the calendar with day, month, season and year.
+
+Specifics: Calendar derived only from the tick number; define month and season lengths; test rollovers.
+
+Read docs/design/phase-01.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 5: Task 1.4 Extend the seeded random generator with separate streams per system.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 1: Simulation core.
+Task 1.4: Extend the seeded random generator with separate streams per system.
+
+Specifics: Derive each stream from world seed plus system name so adding a system does not change other streams; test it.
+
+Read docs/design/phase-01.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 6: Task 1.5 Introduce the entity registry.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 1: Simulation core.
+Task 1.5: Introduce the entity registry.
+
+Specifics: Entity ids are integers with stable creation order; expose create, destroy and iterate helpers.
+
+Read docs/design/phase-01.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 7: Task 1.6 Define the fixed order in which systems run.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 1: Simulation core.
+Task 1.6: Define the fixed order in which systems run.
+
+Specifics: One registry lists systems in order; test that the order is fixed and can be printed.
+
+Read docs/design/phase-01.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 8: Task 1.7 Define the world state shape and its hash.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 1: Simulation core.
+Task 1.7: Define the world state shape and its hash.
+
+Specifics: Define the state shape and a canonical hash over it; same state must hash identically on every run.
+
+Read docs/design/phase-01.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 9: Task 1.8 Send the clock from the server to the browser.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 1: Simulation core.
+Task 1.8: Send the clock from the server to the browser.
+
+Specifics: WebSocket message carries tick and calendar; browser never computes time itself.
+
+Read docs/design/phase-01.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 10: Task 1.9 Show date, tick and seed on screen.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 1: Simulation core.
+Task 1.9: Show date, tick and seed on screen.
+
+Specifics: React overlay showing date, season, tick and seed over the Three.js view.
+
+Read docs/design/phase-01.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 11: Verify phase</h2><button data-copy>Copy prompt</button><pre>Verify Phase 1: Simulation core of Frontier World. Do not add features.
+
+Expected visible result: The ground with a running calendar.
+Done when: Two runs with the same seed and inputs give the same hash.
+
+Check every task in the phase against the design. Write or run a test for the done-when condition, run typecheck, lint, tests, replay check and the tick-time benchmark if they exist. Report each item as pass or fail with evidence. Fix failures one at a time after telling me the cause.</pre></section><nav><a href="index.html">All phases</a><a href="milestone-a.html">Milestone A</a><a href="phase-02.html">Next</a></nav>
+</main>
+<script src="copy.js"></script>
+</body>
+</html>

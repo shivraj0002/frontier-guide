@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 23: Player roles and gunfights</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">All phases</a><a href="milestone-h.html">Milestone H</a><a href="phase-22.html">Previous</a><a href="phase-24.html">Next</a></nav><h1>Phase 23: Player roles and gunfights</h1><p><b>Goal:</b> Give the player a place in the world.</p><p><b>You will see:</b> Walk into a saloon, take a job or start a duel.</p><p><b>Done when:</b> The player can live a year using only systems that NPCs also use.</p><section class="card"><h2>Turn 1: Design</h2><button data-copy>Copy prompt</button><pre>We are starting Phase 23: Player roles and gunfights of Frontier World.
+Goal: Give the player a place in the world.
+
+Read docs/ROADMAP.md and the current code. Then write docs/design/phase-23.md covering data model, systems, protocol changes, database changes, UI, tests and risks for these tasks:
+1. Add player creation.
+2. Add starting roles: outlaw, sheriff, trader, rancher, gunslinger and entrepreneur.
+3. Add player needs and skills.
+4. Add inventory and equipment.
+5. Add interaction with any person or object.
+6. Add gunfights with aim, cover and reload.
+7. Add duels with honor rules.
+8. Add injuries and healing.
+9. Add third-person and first-person camera.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Do not write feature code yet. List any decision you need from me, then wait. If dependencies are not installed, run pnpm install. The database needs a .env file copied from .env.example.</pre></section><section class="card"><h2>Turn 2: Task 23.1 Add player creation.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 23: Player roles and gunfights.
+Task 23.1: Add player creation.
+
+Specifics: Name, appearance and background; same rules as citizens.
+
+Read docs/design/phase-23.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 3: Task 23.2 Add starting roles: outlaw, sheriff, trader, rancher, gunslinger and entrepreneur.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 23: Player roles and gunfights.
+Task 23.2: Add starting roles: outlaw, sheriff, trader, rancher, gunslinger and entrepreneur.
+
+Specifics: Each role starts with different skills, money and contacts.
+
+Read docs/design/phase-23.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 4: Task 23.3 Add player needs and skills.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 23: Player roles and gunfights.
+Task 23.3: Add player needs and skills.
+
+Specifics: Same need system as citizens with friendly warnings.
+
+Read docs/design/phase-23.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 5: Task 23.4 Add inventory and equipment.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 23: Player roles and gunfights.
+Task 23.4: Add inventory and equipment.
+
+Specifics: Weight limit and slots.
+
+Read docs/design/phase-23.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 6: Task 23.5 Add interaction with any person or object.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 23: Player roles and gunfights.
+Task 23.5: Add interaction with any person or object.
+
+Specifics: One menu listing valid actions for the target.
+
+Read docs/design/phase-23.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 7: Task 23.6 Add gunfights with aim, cover and reload.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 23: Player roles and gunfights.
+Task 23.6: Add gunfights with aim, cover and reload.
+
+Specifics: Aim, cover, reload and recovery resolved on the server; test determinism.
+
+Read docs/design/phase-23.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 8: Task 23.7 Add duels with honor rules.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 23: Player roles and gunfights.
+Task 23.7: Add duels with honor rules.
+
+Specifics: Both sides must agree; witnesses judge the outcome.
+
+Read docs/design/phase-23.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 9: Task 23.8 Add injuries and healing.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 23: Player roles and gunfights.
+Task 23.8: Add injuries and healing.
+
+Specifics: Wounds by body part; doctors and rest.
+
+Read docs/design/phase-23.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 10: Task 23.9 Add third-person and first-person camera.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 23: Player roles and gunfights.
+Task 23.9: Add third-person and first-person camera.
+
+Specifics: Switch cameras without changing outcomes.
+
+Read docs/design/phase-23.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 11: Verify phase</h2><button data-copy>Copy prompt</button><pre>Verify Phase 23: Player roles and gunfights of Frontier World. Do not add features.
+
+Expected visible result: Walk into a saloon, take a job or start a duel.
+Done when: The player can live a year using only systems that NPCs also use.
+
+Check every task in the phase against the design. Write or run a test for the done-when condition, run typecheck, lint, tests, replay check and the tick-time benchmark if they exist. Report each item as pass or fail with evidence. Fix failures one at a time after telling me the cause.</pre></section><nav><a href="index.html">All phases</a><a href="milestone-h.html">Milestone H</a><a href="phase-22.html">Previous</a><a href="phase-24.html">Next</a></nav>
+</main>
+<script src="copy.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+body{margin:0;background:#1a1410;color:#eadfce;font:16px/1.55 system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 64px}
+a{color:#e0a458}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+.card{background:#251d16;border:1px solid #3d3225;border-radius:8px;padding:16px;margin:16px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#120e0a;border-radius:6px;padding:12px;font-size:13px}
+button{background:#e0a458;color:#111;border:0;border-radius:6px;padding:6px 14px;cursor:pointer}
+h2{font-size:18px;margin:0 0 8px}

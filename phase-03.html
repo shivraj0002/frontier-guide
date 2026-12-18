@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 3: Live server link</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav><a href="index.html">All phases</a><a href="milestone-a.html">Milestone A</a><a href="phase-02.html">Previous</a><a href="phase-04.html">Next</a></nav><h1>Phase 3: Live server link</h1><p><b>Goal:</b> Make the server own the world and stream it.</p><p><b>You will see:</b> The same world in two browser tabs.</p><p><b>Done when:</b> Both tabs stay in step and refreshing loses nothing.</p><section class="card"><h2>Turn 1: Design</h2><button data-copy>Copy prompt</button><pre>We are starting Phase 3: Live server link of Frontier World.
+Goal: Make the server own the world and stream it.
+
+Read docs/ROADMAP.md and the current code. Then write docs/design/phase-03.md covering data model, systems, protocol changes, database changes, UI, tests and risks for these tasks:
+1. Define message types for input, state and events.
+2. Validate every incoming message.
+3. Send a full snapshot when a client joins.
+4. Send only nearby changes afterwards.
+5. Smooth movement between server updates.
+6. Reconnect cleanly after a dropped connection.
+7. Add pause and speed controls.
+8. Run the simulation loop on a fixed step.
+9. Add a connection status indicator.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Do not write feature code yet. List any decision you need from me, then wait. If dependencies are not installed, run pnpm install. The database needs a .env file copied from .env.example.</pre></section><section class="card"><h2>Turn 2: Task 3.1 Define message types for input, state and events.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 3: Live server link.
+Task 3.1: Define message types for input, state and events.
+
+Specifics: Types in packages/protocol validated with zod; encode compactly; version the protocol.
+
+Read docs/design/phase-03.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 3: Task 3.2 Validate every incoming message.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 3: Live server link.
+Task 3.2: Validate every incoming message.
+
+Specifics: Reject malformed, oversized and too frequent messages without crashing; test each case.
+
+Read docs/design/phase-03.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 4: Task 3.3 Send a full snapshot when a client joins.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 3: Live server link.
+Task 3.3: Send a full snapshot when a client joins.
+
+Specifics: Snapshot includes tick, seed, calendar and entities near the camera.
+
+Read docs/design/phase-03.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 5: Task 3.4 Send only nearby changes afterwards.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 3: Live server link.
+Task 3.4: Send only nearby changes afterwards.
+
+Specifics: Interest area around the camera; send created, changed and removed entities only.
+
+Read docs/design/phase-03.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 6: Task 3.5 Smooth movement between server updates.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 3: Live server link.
+Task 3.5: Smooth movement between server updates.
+
+Specifics: Interpolate between the last two states; handle uneven arrival.
+
+Read docs/design/phase-03.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 7: Task 3.6 Reconnect cleanly after a dropped connection.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 3: Live server link.
+Task 3.6: Reconnect cleanly after a dropped connection.
+
+Specifics: Retry with backoff and resync from a fresh snapshot.
+
+Read docs/design/phase-03.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 8: Task 3.7 Add pause and speed controls.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 3: Live server link.
+Task 3.7: Add pause and speed controls.
+
+Specifics: Server side state shared by all clients; show the speed in the interface.
+
+Read docs/design/phase-03.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 9: Task 3.8 Run the simulation loop on a fixed step.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 3: Live server link.
+Task 3.8: Run the simulation loop on a fixed step.
+
+Specifics: Fixed step with a catch-up limit; the loop never blocks on I/O.
+
+Read docs/design/phase-03.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 10: Task 3.9 Add a connection status indicator.</h2><button data-copy>Copy prompt</button><pre>Frontier World, Phase 3: Live server link.
+Task 3.9: Add a connection status indicator.
+
+Specifics: Visible connected, reconnecting and offline states.
+
+Read docs/design/phase-03.md and the related code first, then give a short plan.
+
+Rules:
+- Game rules live in packages/sim-core and run on the server. The browser only draws and sends input.
+- Same seed and inputs must give the same state hash. No Math.random, wall-clock time or engine-dependent math in the simulation.
+- Content is data, not code.
+- No code comments.
+- Keep existing tests passing and add tests for new behavior.
+
+Finish by running pnpm typecheck, pnpm lint and pnpm test. Show the results, say what changed and how I can see it in the browser. Do only this task.</pre></section><section class="card"><h2>Turn 11: Verify phase</h2><button data-copy>Copy prompt</button><pre>Verify Phase 3: Live server link of Frontier World. Do not add features.
+
+Expected visible result: The same world in two browser tabs.
+Done when: Both tabs stay in step and refreshing loses nothing.
+
+Check every task in the phase against the design. Write or run a test for the done-when condition, run typecheck, lint, tests, replay check and the tick-time benchmark if they exist. Report each item as pass or fail with evidence. Fix failures one at a time after telling me the cause.</pre></section><nav><a href="index.html">All phases</a><a href="milestone-a.html">Milestone A</a><a href="phase-02.html">Previous</a><a href="phase-04.html">Next</a></nav>
+</main>
+<script src="copy.js"></script>
+</body>
+</html>
